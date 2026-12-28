@@ -1,5 +1,7 @@
 # Test Suite Auditor
 
+[![Tests](https://github.com/MrLuke82/Test-Suite-Auditor/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/MrLuke82/Test-Suite-Auditor/actions/workflows/tests.yml)
+
 A passing test suite can miss bugs. I built this tool to see which small changes a Python test suite can detect. It changes one part of the code at a time, runs the tests and shows which changes went undetected.
 
 The project uses the Python standard library and runs each version of the code in a separate temporary copy of the project.
