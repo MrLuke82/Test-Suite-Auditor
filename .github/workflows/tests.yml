@@ -1,0 +1,45 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13", "3.14"]
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package
+        run: python -m pip install .
+
+      - name: Check package dependencies
+        run: python -m pip check
+
+      - name: Run test suite
+        run: python -m unittest discover -s tests -v
+
+      - name: Run installed command
+        working-directory: ${{ runner.temp }}
+        run: |
+          test-suite-auditor "$GITHUB_WORKSPACE/examples/order_pricing" pricing.py --tests tests_extended --min-score 100

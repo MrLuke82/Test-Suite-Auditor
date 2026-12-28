@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "test-suite-auditor"
+version = "0.1.0"
+description = "A mutation testing tool for Python unittest suites"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [{name = "Luca Amonti"}]
+dependencies = []
+
+[project.scripts]
+test-suite-auditor = "test_suite_auditor.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["test_suite_auditor*"]

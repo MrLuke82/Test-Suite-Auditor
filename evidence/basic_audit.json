@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "target": "pricing.py",
+  "test_dir": "tests_basic",
+  "timeout_seconds": 10.0,
+  "min_score": 80.0,
+  "status": "below_threshold",
+  "summary": {
+    "total": 8,
+    "killed": 2,
+    "survived": 6,
+    "timeout": 0,
+    "error": 0,
+    "scored": 8,
+    "mutation_score": 25.0
+  },
+  "baseline": {
+    "status": "passed",
+    "exit_code": 0,
+    "tests": 2,
+    "skipped": 0,
+    "output": "test_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+  },
+  "mutants": [
+    {
+      "mutation": {
+        "id": "M0001",
+        "line": 4,
+        "column": 53,
+        "start": 106,
+        "end": 111,
+        "original": "False",
+        "replacement": "True"
+      },
+      "status": "survived",
+      "run": {
+        "status": "passed",
+        "exit_code": 0,
+        "tests": 2,
+        "skipped": 0,
+        "output": "test_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0002",
+        "line": 5,
+        "column": 23,
+        "start": 143,
+        "end": 144,
+        "original": "<",
+        "replacement": "<="
+      },
+      "status": "survived",
+      "run": {
+        "status": "passed",
+        "exit_code": 0,
+        "tests": 2,
+        "skipped": 0,
+        "output": "test_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0003",
+        "line": 9,
+        "column": 15,
+        "start": 236,
+        "end": 239,
+        "original": "and",
+        "replacement": "or"
+      },
+      "status": "survived",
+      "run": {
+        "status": "passed",
+        "exit_code": 0,
+        "tests": 2,
+        "skipped": 0,
+        "output": "test_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0004",
+        "line": 9,
+        "column": 34,
+        "start": 255,
+        "end": 257,
+        "original": ">=",
+        "replacement": ">"
+      },
+      "status": "survived",
+      "run": {
+        "status": "passed",
+        "exit_code": 0,
+        "tests": 2,
+        "skipped": 0,
+        "output": "test_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0005",
+        "line": 10,
+        "column": 35,
+        "start": 299,
+        "end": 301,
+        "original": "//",
+        "replacement": "/"
+      },
+      "status": "survived",
+      "run": {
+        "status": "passed",
+        "exit_code": 0,
+        "tests": 2,
+        "skipped": 0,
+        "output": "test_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0006",
+        "line": 12,
+        "column": 36,
+        "start": 341,
+        "end": 343,
+        "original": ">=",
+        "replacement": ">"
+      },
+      "status": "survived",
+      "run": {
+        "status": "passed",
+        "exit_code": 0,
+        "tests": 2,
+        "skipped": 0,
+        "output": "test_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0007",
+        "line": 13,
+        "column": 27,
+        "start": 384,
+        "end": 385,
+        "original": "-",
+        "replacement": "+"
+      },
+      "status": "killed",
+      "run": {
+        "status": "failed",
+        "exit_code": 1,
+        "tests": 2,
+        "skipped": 0,
+        "output": "test_member_discount (test_pricing.PricingTests.test_member_discount) ... FAIL\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\n\n======================================================================\nFAIL: test_member_discount (test_pricing.PricingTests.test_member_discount)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-wahuy8j7/M0007/tests_basic/test_pricing.py\", line 11, in test_member_discount\n    self.assertEqual(order_total(12000, True), 10800)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 13200 != 10800\n\n----------------------------------------------------------------------\nRan 2 tests in 0.003s\n\nFAILED (failures=1)\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0008",
+        "line": 13,
+        "column": 38,
+        "start": 395,
+        "end": 396,
+        "original": "+",
+        "replacement": "-"
+      },
+      "status": "killed",
+      "run": {
+        "status": "failed",
+        "exit_code": 1,
+        "tests": 2,
+        "skipped": 0,
+        "output": "test_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... FAIL\n\n======================================================================\nFAIL: test_small_order (test_pricing.PricingTests.test_small_order)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-wahuy8j7/M0008/tests_basic/test_pricing.py\", line 8, in test_small_order\n    self.assertEqual(order_total(2000), 2599)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1401 != 2599\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nFAILED (failures=1)\n"
+      }
+    }
+  ]
+}

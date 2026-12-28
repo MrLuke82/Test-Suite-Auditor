@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "target": "pricing.py",
+  "test_dir": "tests_extended",
+  "timeout_seconds": 10.0,
+  "min_score": 80.0,
+  "status": "complete",
+  "summary": {
+    "total": 8,
+    "killed": 8,
+    "survived": 0,
+    "timeout": 0,
+    "error": 0,
+    "scored": 8,
+    "mutation_score": 100.0
+  },
+  "baseline": {
+    "status": "passed",
+    "exit_code": 0,
+    "tests": 8,
+    "skipped": 0,
+    "output": "test_discount_boundary (test_pricing.PricingTests.test_discount_boundary) ... ok\ntest_discount_rounding (test_pricing.PricingTests.test_discount_rounding) ... ok\ntest_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_negative_subtotal (test_pricing.PricingTests.test_negative_subtotal) ... ok\ntest_non_member_above_discount_threshold (test_pricing.PricingTests.test_non_member_above_discount_threshold) ... ok\ntest_shipping_boundary (test_pricing.PricingTests.test_shipping_boundary) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\ntest_zero_subtotal (test_pricing.PricingTests.test_zero_subtotal) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.000s\n\nOK\n"
+  },
+  "mutants": [
+    {
+      "mutation": {
+        "id": "M0001",
+        "line": 4,
+        "column": 53,
+        "start": 106,
+        "end": 111,
+        "original": "False",
+        "replacement": "True"
+      },
+      "status": "killed",
+      "run": {
+        "status": "failed",
+        "exit_code": 1,
+        "tests": 8,
+        "skipped": 0,
+        "output": "test_discount_boundary (test_pricing.PricingTests.test_discount_boundary) ... ok\ntest_discount_rounding (test_pricing.PricingTests.test_discount_rounding) ... ok\ntest_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_negative_subtotal (test_pricing.PricingTests.test_negative_subtotal) ... ok\ntest_non_member_above_discount_threshold (test_pricing.PricingTests.test_non_member_above_discount_threshold) ... FAIL\ntest_shipping_boundary (test_pricing.PricingTests.test_shipping_boundary) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\ntest_zero_subtotal (test_pricing.PricingTests.test_zero_subtotal) ... ok\n\n======================================================================\nFAIL: test_non_member_above_discount_threshold (test_pricing.PricingTests.test_non_member_above_discount_threshold)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0001/tests_extended/test_pricing.py\", line 30, in test_non_member_above_discount_threshold\n    self.assertEqual(order_total(12000), 12000)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 10800 != 12000\n\n----------------------------------------------------------------------\nRan 8 tests in 0.000s\n\nFAILED (failures=1)\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0002",
+        "line": 5,
+        "column": 23,
+        "start": 143,
+        "end": 144,
+        "original": "<",
+        "replacement": "<="
+      },
+      "status": "killed",
+      "run": {
+        "status": "failed",
+        "exit_code": 1,
+        "tests": 8,
+        "skipped": 0,
+        "output": "test_discount_boundary (test_pricing.PricingTests.test_discount_boundary) ... ok\ntest_discount_rounding (test_pricing.PricingTests.test_discount_rounding) ... ok\ntest_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_negative_subtotal (test_pricing.PricingTests.test_negative_subtotal) ... ok\ntest_non_member_above_discount_threshold (test_pricing.PricingTests.test_non_member_above_discount_threshold) ... ok\ntest_shipping_boundary (test_pricing.PricingTests.test_shipping_boundary) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\ntest_zero_subtotal (test_pricing.PricingTests.test_zero_subtotal) ... ERROR\n\n======================================================================\nERROR: test_zero_subtotal (test_pricing.PricingTests.test_zero_subtotal)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0002/tests_extended/test_pricing.py\", line 18, in test_zero_subtotal\n    self.assertEqual(order_total(0), 599)\n                     ~~~~~~~~~~~^^^\n  File \"/tmp/suite-audit-8jvva0_5/M0002/pricing.py\", line 6, in order_total\n    raise ValueError(\"Subtotal cannot be negative\")\nValueError: Subtotal cannot be negative\n\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nFAILED (errors=1)\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0003",
+        "line": 9,
+        "column": 15,
+        "start": 236,
+        "end": 239,
+        "original": "and",
+        "replacement": "or"
+      },
+      "status": "killed",
+      "run": {
+        "status": "failed",
+        "exit_code": 1,
+        "tests": 8,
+        "skipped": 0,
+        "output": "test_discount_boundary (test_pricing.PricingTests.test_discount_boundary) ... FAIL\ntest_discount_rounding (test_pricing.PricingTests.test_discount_rounding) ... ok\ntest_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_negative_subtotal (test_pricing.PricingTests.test_negative_subtotal) ... ok\ntest_non_member_above_discount_threshold (test_pricing.PricingTests.test_non_member_above_discount_threshold) ... FAIL\ntest_shipping_boundary (test_pricing.PricingTests.test_shipping_boundary) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\ntest_zero_subtotal (test_pricing.PricingTests.test_zero_subtotal) ... ok\n\n======================================================================\nFAIL: test_discount_boundary (test_pricing.PricingTests.test_discount_boundary)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0003/tests_extended/test_pricing.py\", line 26, in test_discount_boundary\n    self.assertEqual(order_total(9999, True), 9999)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 9000 != 9999\n\n======================================================================\nFAIL: test_non_member_above_discount_threshold (test_pricing.PricingTests.test_non_member_above_discount_threshold)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0003/tests_extended/test_pricing.py\", line 30, in test_non_member_above_discount_threshold\n    self.assertEqual(order_total(12000), 12000)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 10800 != 12000\n\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nFAILED (failures=2)\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0004",
+        "line": 9,
+        "column": 34,
+        "start": 255,
+        "end": 257,
+        "original": ">=",
+        "replacement": ">"
+      },
+      "status": "killed",
+      "run": {
+        "status": "failed",
+        "exit_code": 1,
+        "tests": 8,
+        "skipped": 0,
+        "output": "test_discount_boundary (test_pricing.PricingTests.test_discount_boundary) ... FAIL\ntest_discount_rounding (test_pricing.PricingTests.test_discount_rounding) ... ok\ntest_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_negative_subtotal (test_pricing.PricingTests.test_negative_subtotal) ... ok\ntest_non_member_above_discount_threshold (test_pricing.PricingTests.test_non_member_above_discount_threshold) ... ok\ntest_shipping_boundary (test_pricing.PricingTests.test_shipping_boundary) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\ntest_zero_subtotal (test_pricing.PricingTests.test_zero_subtotal) ... ok\n\n======================================================================\nFAIL: test_discount_boundary (test_pricing.PricingTests.test_discount_boundary)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0004/tests_extended/test_pricing.py\", line 27, in test_discount_boundary\n    self.assertEqual(order_total(10000, True), 9000)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 10000 != 9000\n\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nFAILED (failures=1)\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0005",
+        "line": 10,
+        "column": 35,
+        "start": 299,
+        "end": 301,
+        "original": "//",
+        "replacement": "/"
+      },
+      "status": "killed",
+      "run": {
+        "status": "failed",
+        "exit_code": 1,
+        "tests": 8,
+        "skipped": 0,
+        "output": "test_discount_boundary (test_pricing.PricingTests.test_discount_boundary) ... ok\ntest_discount_rounding (test_pricing.PricingTests.test_discount_rounding) ... FAIL\ntest_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_negative_subtotal (test_pricing.PricingTests.test_negative_subtotal) ... ok\ntest_non_member_above_discount_threshold (test_pricing.PricingTests.test_non_member_above_discount_threshold) ... ok\ntest_shipping_boundary (test_pricing.PricingTests.test_shipping_boundary) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\ntest_zero_subtotal (test_pricing.PricingTests.test_zero_subtotal) ... ok\n\n======================================================================\nFAIL: test_discount_rounding (test_pricing.PricingTests.test_discount_rounding)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0005/tests_extended/test_pricing.py\", line 35, in test_discount_rounding\n    self.assertEqual(result, 9001)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: 9000.9 != 9001\n\n----------------------------------------------------------------------\nRan 8 tests in 0.000s\n\nFAILED (failures=1)\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0006",
+        "line": 12,
+        "column": 36,
+        "start": 341,
+        "end": 343,
+        "original": ">=",
+        "replacement": ">"
+      },
+      "status": "killed",
+      "run": {
+        "status": "failed",
+        "exit_code": 1,
+        "tests": 8,
+        "skipped": 0,
+        "output": "test_discount_boundary (test_pricing.PricingTests.test_discount_boundary) ... ok\ntest_discount_rounding (test_pricing.PricingTests.test_discount_rounding) ... ok\ntest_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_negative_subtotal (test_pricing.PricingTests.test_negative_subtotal) ... ok\ntest_non_member_above_discount_threshold (test_pricing.PricingTests.test_non_member_above_discount_threshold) ... ok\ntest_shipping_boundary (test_pricing.PricingTests.test_shipping_boundary) ... FAIL\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\ntest_zero_subtotal (test_pricing.PricingTests.test_zero_subtotal) ... ok\n\n======================================================================\nFAIL: test_shipping_boundary (test_pricing.PricingTests.test_shipping_boundary)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0006/tests_extended/test_pricing.py\", line 22, in test_shipping_boundary\n    self.assertEqual(order_total(5000), 5000)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 5599 != 5000\n\n----------------------------------------------------------------------\nRan 8 tests in 0.000s\n\nFAILED (failures=1)\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0007",
+        "line": 13,
+        "column": 27,
+        "start": 384,
+        "end": 385,
+        "original": "-",
+        "replacement": "+"
+      },
+      "status": "killed",
+      "run": {
+        "status": "failed",
+        "exit_code": 1,
+        "tests": 8,
+        "skipped": 0,
+        "output": "test_discount_boundary (test_pricing.PricingTests.test_discount_boundary) ... FAIL\ntest_discount_rounding (test_pricing.PricingTests.test_discount_rounding) ... FAIL\ntest_member_discount (test_pricing.PricingTests.test_member_discount) ... FAIL\ntest_negative_subtotal (test_pricing.PricingTests.test_negative_subtotal) ... ok\ntest_non_member_above_discount_threshold (test_pricing.PricingTests.test_non_member_above_discount_threshold) ... ok\ntest_shipping_boundary (test_pricing.PricingTests.test_shipping_boundary) ... ok\ntest_small_order (test_pricing.PricingTests.test_small_order) ... ok\ntest_zero_subtotal (test_pricing.PricingTests.test_zero_subtotal) ... ok\n\n======================================================================\nFAIL: test_discount_boundary (test_pricing.PricingTests.test_discount_boundary)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0007/tests_extended/test_pricing.py\", line 27, in test_discount_boundary\n    self.assertEqual(order_total(10000, True), 9000)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 11000 != 9000\n\n======================================================================\nFAIL: test_discount_rounding (test_pricing.PricingTests.test_discount_rounding)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0007/tests_extended/test_pricing.py\", line 35, in test_discount_rounding\n    self.assertEqual(result, 9001)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: 11001 != 9001\n\n======================================================================\nFAIL: test_member_discount (test_pricing.PricingTests.test_member_discount)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0007/tests_extended/test_pricing.py\", line 11, in test_member_discount\n    self.assertEqual(order_total(12000, True), 10800)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 13200 != 10800\n\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nFAILED (failures=3)\n"
+      }
+    },
+    {
+      "mutation": {
+        "id": "M0008",
+        "line": 13,
+        "column": 38,
+        "start": 395,
+        "end": 396,
+        "original": "+",
+        "replacement": "-"
+      },
+      "status": "killed",
+      "run": {
+        "status": "failed",
+        "exit_code": 1,
+        "tests": 8,
+        "skipped": 0,
+        "output": "test_discount_boundary (test_pricing.PricingTests.test_discount_boundary) ... ok\ntest_discount_rounding (test_pricing.PricingTests.test_discount_rounding) ... ok\ntest_member_discount (test_pricing.PricingTests.test_member_discount) ... ok\ntest_negative_subtotal (test_pricing.PricingTests.test_negative_subtotal) ... ok\ntest_non_member_above_discount_threshold (test_pricing.PricingTests.test_non_member_above_discount_threshold) ... ok\ntest_shipping_boundary (test_pricing.PricingTests.test_shipping_boundary) ... FAIL\ntest_small_order (test_pricing.PricingTests.test_small_order) ... FAIL\ntest_zero_subtotal (test_pricing.PricingTests.test_zero_subtotal) ... FAIL\n\n======================================================================\nFAIL: test_shipping_boundary (test_pricing.PricingTests.test_shipping_boundary)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0008/tests_extended/test_pricing.py\", line 21, in test_shipping_boundary\n    self.assertEqual(order_total(4999), 5598)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 4400 != 5598\n\n======================================================================\nFAIL: test_small_order (test_pricing.PricingTests.test_small_order)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0008/tests_extended/test_pricing.py\", line 8, in test_small_order\n    self.assertEqual(order_total(2000), 2599)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1401 != 2599\n\n======================================================================\nFAIL: test_zero_subtotal (test_pricing.PricingTests.test_zero_subtotal)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/suite-audit-8jvva0_5/M0008/tests_extended/test_pricing.py\", line 18, in test_zero_subtotal\n    self.assertEqual(order_total(0), 599)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\nAssertionError: -599 != 599\n\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nFAILED (failures=3)\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+Target: pricing.py
+Baseline: passed
+Baseline tests: 8 (skipped: 0)
+M0001  4:53  False -> True  killed
+M0002  5:23  < -> <=  killed
+M0003  9:15  and -> or  killed
+M0004  9:34  >= -> >  killed
+M0005  10:35  // -> /  killed
+M0006  12:36  >= -> >  killed
+M0007  13:27  - -> +  killed
+M0008  13:38  + -> -  killed
+
+Mutations: 8
+Killed: 8
+Survived: 0
+Timeouts: 0
+Errors: 0
+Scored mutations: 8/8
+Mutation score: 100.00%
+Minimum score: 80%
+Audit status: complete
+Report saved: evidence/extended_audit.json
+
+Exit code: 0

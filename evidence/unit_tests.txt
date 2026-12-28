@@ -1,0 +1,44 @@
+Python 3.14.4
+test_baseline_failure_report (test_cli.CLITests.test_baseline_failure_report) ... ok
+test_invalid_threshold (test_cli.CLITests.test_invalid_threshold) ... ok
+test_invalid_timeout (test_cli.CLITests.test_invalid_timeout) ... ok
+test_json_and_console (test_cli.CLITests.test_json_and_console) ... ok
+test_no_mutations (test_cli.CLITests.test_no_mutations) ... ok
+test_refuses_to_overwrite_report (test_cli.CLITests.test_refuses_to_overwrite_report) ... ok
+test_threshold_failure (test_cli.CLITests.test_threshold_failure) ... ok
+test_threshold_pass (test_cli.CLITests.test_threshold_pass) ... ok
+test_only_errors_have_no_score (test_cli.ReportTests.test_only_errors_have_no_score) ... ok
+test_partial_score (test_cli.ReportTests.test_partial_score) ... ok
+test_order_pricing_comparison (test_examples.ExampleTests.test_order_pricing_comparison) ... ok
+test_arithmetic (test_mutations.MutationTests.test_arithmetic) ... ok
+test_boolean_operations (test_mutations.MutationTests.test_boolean_operations) ... ok
+test_chained_comparison (test_mutations.MutationTests.test_chained_comparison) ... ok
+test_comments_and_strings_are_preserved (test_mutations.MutationTests.test_comments_and_strings_are_preserved) ... ok
+test_comparison_boundary (test_mutations.MutationTests.test_comparison_boundary) ... ok
+test_ids_are_stable (test_mutations.MutationTests.test_ids_are_stable) ... ok
+test_invalid_source (test_mutations.MutationTests.test_invalid_source) ... ok
+test_nested_multiline_expression (test_mutations.MutationTests.test_nested_multiline_expression) ... ok
+test_no_candidates (test_mutations.MutationTests.test_no_candidates) ... ok
+test_non_newline_unicode_separator (test_mutations.MutationTests.test_non_newline_unicode_separator) ... ok
+test_source_mismatch (test_mutations.MutationTests.test_source_mismatch) ... ok
+test_unicode_columns (test_mutations.MutationTests.test_unicode_columns) ... ok
+test_baseline_failure_stops_audit (test_runner.RunnerTests.test_baseline_failure_stops_audit) ... ok
+test_baseline_timeout (test_runner.RunnerTests.test_baseline_timeout) ... ok
+test_empty_suite_stops_audit (test_runner.RunnerTests.test_empty_suite_stops_audit) ... ok
+test_isolated_copies (test_runner.RunnerTests.test_isolated_copies) ... ok
+test_killed_and_survived (test_runner.RunnerTests.test_killed_and_survived) ... ok
+test_mutant_process_exit_is_error (test_runner.RunnerTests.test_mutant_process_exit_is_error) ... ok
+test_mutant_skips_test (test_runner.RunnerTests.test_mutant_skips_test) ... ok
+test_mutant_timeout (test_runner.RunnerTests.test_mutant_timeout) ... ok
+test_no_mutations (test_runner.RunnerTests.test_no_mutations) ... ok
+test_paths_outside_project_are_rejected (test_runner.RunnerTests.test_paths_outside_project_are_rejected) ... ok
+test_skipped_suite_stops_audit (test_runner.RunnerTests.test_skipped_suite_stops_audit) ... ok
+test_source_encoding_and_line_endings (test_runner.RunnerTests.test_source_encoding_and_line_endings) ... ok
+test_symlink_is_rejected (test_runner.RunnerTests.test_symlink_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 7.875s
+
+OK
+
+Exit code: 0

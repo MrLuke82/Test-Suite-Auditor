@@ -1,0 +1,24 @@
+Target: pricing.py
+Baseline: passed
+Baseline tests: 2 (skipped: 0)
+M0001  4:53  False -> True  survived
+M0002  5:23  < -> <=  survived
+M0003  9:15  and -> or  survived
+M0004  9:34  >= -> >  survived
+M0005  10:35  // -> /  survived
+M0006  12:36  >= -> >  survived
+M0007  13:27  - -> +  killed
+M0008  13:38  + -> -  killed
+
+Mutations: 8
+Killed: 2
+Survived: 6
+Timeouts: 0
+Errors: 0
+Scored mutations: 8/8
+Mutation score: 25.00%
+Minimum score: 80%
+Audit status: below_threshold
+Report saved: evidence/basic_audit.json
+
+Exit code: 1
